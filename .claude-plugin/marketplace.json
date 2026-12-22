@@ -1,0 +1,11 @@
+{
+  "name": "flat-explainer",
+  "owner": { "name": "AI Adventurer" },
+  "plugins": [
+    {
+      "name": "flat-explainer",
+      "source": "./",
+      "description": "Turn one question into a finished animated explainer video, drawn, voiced and scored in code"
+    }
+  ]
+}

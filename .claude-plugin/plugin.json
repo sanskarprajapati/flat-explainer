@@ -1,0 +1,8 @@
+{
+  "name": "flat-explainer",
+  "description": "Turn one question into a finished animated explainer video, drawn, voiced and scored in code",
+  "version": "0.1.0",
+  "author": { "name": "AI Adventurer" },
+  "license": "MIT",
+  "repository": "https://github.com/sanskarprajapati/flat-explainer"
+}
